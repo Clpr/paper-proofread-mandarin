@@ -1,0 +1,17 @@
+# OS
+.DS_Store
+Thumbs.db
+
+# Editors / IDEs
+.idea/
+.vscode/
+
+# Python
+__pycache__/
+*.pyc
+
+# Runtime logs
+*.log
+
+# 校对的中间产物（提取文本）默认不入库，保留示例报告
+*.extracted.txt
